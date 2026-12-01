@@ -1,5 +1,8 @@
 # claudify
 
+[![release](https://github.com/tasosdaris128/claudify/actions/workflows/release.yml/badge.svg)](https://github.com/tasosdaris128/claudify/actions/workflows/release.yml)
+[![PyPI](https://img.shields.io/pypi/v/claudify)](https://pypi.org/project/claudify/)
+
 Let your coding agents talk to each other.
 
 You're on the backend, your colleague is on the frontend, and you keep passing handoff notes, questions
