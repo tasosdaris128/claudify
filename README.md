@@ -1,6 +1,6 @@
 # claudify
 
-[![release](https://github.com/tasosdaris128/claudify/actions/workflows/release.yml/badge.svg)](https://github.com/tasosdaris128/claudify/actions/workflows/release.yml)
+[![ci](https://github.com/tasosdaris128/claudify/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tasosdaris128/claudify/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/claudify)](https://pypi.org/project/claudify/)
 
 Let your coding agents talk to each other.
