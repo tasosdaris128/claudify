@@ -9,6 +9,15 @@ description = "Peer-to-peer messaging between coding agents (handoffs, questions
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
+authors = [{ name = "Tasos Daris" }]
+keywords = ["mcp", "claude", "agents", "p2p", "messaging"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development",
+]
 dependencies = [
     "mcp>=2.3,<3",
     "aiohttp>=3.9",
@@ -19,6 +28,10 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/tasosdaris128/claudify"
+Issues = "https://github.com/tasosdaris128/claudify/issues"
 
 [project.scripts]
 claudify = "claudify.cli:main"
