@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claudify"
+version = "0.1.0"
+description = "Peer-to-peer messaging between coding agents (handoffs, questions, change requests) over MCP."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=2.3,<3",
+    "aiohttp>=3.9",
+    "pynacl>=1.5",
+    "zeroconf>=0.130",
+    "platformdirs>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+claudify = "claudify.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/claudify"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
